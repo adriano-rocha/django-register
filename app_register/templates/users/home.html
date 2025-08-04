@@ -1,0 +1,12 @@
+{% extends 'users/base.html' %}
+{% block conteudo %}
+<form action="{% url 'list_users' %}" method="post">
+  {% csrf_token %}
+  <div style="text-align: center" class="container">
+    <h1>𝕌𝕤𝕖𝕣𝕤 ℝ𝕖𝕘𝕚𝕤𝕥𝕖𝕣</h1>
+    Name <input name="name" class="form-control-sm" type="text" /> Age
+    <input name="age" class="form-control-sm" type="text" />
+    <button class="form-control-sm">Send</button>
+  </div>
+</form>
+{% endblock %}s
